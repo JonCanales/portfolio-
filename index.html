@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Jonathan Canales — Software Engineer</title>
+  <meta name="description" content="Jonathan Canales — Software & Chaos Engineer at NBCUniversal. Resilience and reliability for Peacock, Sky, Showmax, and NOW/WOW, serving 40+ million users." />
+  <meta name="author" content="Jonathan Canales" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jonathan Canales — Software Engineer" />
+  <meta property="og:description" content="Software & Chaos Engineer at NBCUniversal. Resilience and reliability for streaming platforms serving 40+ million users." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__mark">JC</span>
+      <span class="nav__name">Jonathan Canales</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Focus</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--small" href="#contact">Let's talk</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <div class="hero__grid">
+          <aside class="profile">
+            <div class="profile__avatar"><span>JC</span></div>
+            <h2 class="profile__name">Jonathan Canales</h2>
+            <p class="profile__role">
+              <span class="profile__badge" aria-hidden="true">&#9889;</span>
+              Software Engineer
+            </p>
+            <p class="profile__bio">
+              Based in Philadelphia. Streaming reliability at NBCUniversal, and network
+            automation + internal tooling at T-Mobile for millions of customers.
+            </p>
+            <div class="profile__socials">
+              <a href="https://www.linkedin.com/in/joncanales/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              </a>
+            </div>
+          </aside>
+
+          <div class="hero__content">
+            <p class="hero__eyebrow">
+              <span class="dot"></span> Philadelphia, PA · Available for new work
+            </p>
+            <h1 class="hero__title">
+              SOFTWARE
+              <span class="hero__title-accent">ENGINEER</span>
+            </h1>
+            <p class="hero__lede">
+              I'm <strong>Jonathan Canales</strong>, a software engineer with chaos,
+              SRE, automation, CI/CD, and cloud experience at NBCUniversal. I previously supported
+              network automations/internal tooling at T-Mobile, built for millions of customers.
+            </p>
+            <div class="hero__cta">
+              <a class="btn" href="#projects">View my work</a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/joncanales/" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+            <ul class="stats">
+              <li>
+                <span class="stats__num" data-count="5" data-suffix="+">0</span>
+                <span class="stats__label">Years of<br />experience</span>
+              </li>
+              <li>
+                <span class="stats__num" data-count="40" data-suffix="M+">0</span>
+                <span class="stats__label">Users<br />served</span>
+              </li>
+              <li>
+                <span class="stats__num" data-count="4" data-suffix="">0</span>
+                <span class="stats__label">Streaming<br />platforms</span>
+              </li>
+              <li>
+                <span class="stats__num stats__num--text">AWS</span>
+                <span class="stats__label">Developer<br />Associate</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <h2 class="section__title">About</h2>
+      </div>
+      <div class="about">
+        <p>
+          At NBCUniversal I work on the resilience and reliability of streaming
+          platforms that serve 40+ million users: Peacock, Sky, Showmax, and
+          NOW/WOW. The job is to find failure points in production and remove
+          them before viewers ever feel them.
+        </p>
+        <p>
+          That work sits at the intersection of chaos engineering, SRE, automation,
+          and cloud. I inject faults on purpose, test how AI and ML systems hold
+          up under failure, and build the automation that makes those checks
+          repeatable at scale.
+        </p>
+        <p>
+          Before NBCUniversal, I supported automations for T-Mobile cell towers.
+          Those systems sit under millions of customers: when a tower workflow
+          fails, the network feels it, so the automation has to be reliable.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+      <div class="jobs">
+        <article class="job">
+          <div class="job__meta">
+            <p class="job__company">NBCUniversal</p>
+            <p class="job__when">Current</p>
+          </div>
+          <div>
+            <h3 class="job__role">Software &amp; Chaos Engineer</h3>
+            <p class="job__summary">
+              Resilience and reliability for OTT streaming platforms serving
+              40+ million users — Peacock, Sky, Showmax, and NOW/WOW. Chaos
+              engineering and fault injection, AI/ML reliability testing, and
+              the automation behind both.
+            </p>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job__meta">
+            <p class="job__company">T-Mobile</p>
+          </div>
+          <div>
+            <h3 class="job__role">Software Engineer → Internal Tooling + Automation</h3>
+            <p class="job__summary">
+              Supported the automations behind T-Mobile cell towers, keeping
+              those workflows reliable for millions of customers on the network.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <h2 class="section__title">Education</h2>
+      </div>
+      <div class="jobs">
+        <article class="job">
+          <div class="job__meta">
+            <p class="job__company">Western Governors University</p>
+            <p class="job__when">In progress</p>
+          </div>
+          <div>
+            <h3 class="job__role">M.S. Computer Science — AI/ML</h3>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job__meta">
+            <p class="job__company">Rutgers University</p>
+            <p class="job__when">B.A.</p>
+          </div>
+          <div>
+            <h3 class="job__role">Computer Science, Minor in Data Science</h3>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job__meta">
+            <p class="job__company">Amazon Web Services</p>
+            <p class="job__when">Certified</p>
+          </div>
+          <div>
+            <h3 class="job__role">AWS Certified Developer – Associate</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section__head">
+        <span class="section__index">04</span>
+        <h2 class="section__title">Focus</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card__kicker">Chaos</span>
+          <h3>Fault injection for streaming</h3>
+          <p>Chaos engineering on OTT platforms, breaking production paths on purpose so Peacock, Sky, Showmax, and NOW/WOW fail safely.</p>
+        </article>
+        <article class="card card--lime">
+          <span class="card__kicker">AI reliability</span>
+          <h3>Test the model, then the outage</h3>
+          <p>Reliability and resilience testing for AI and ML systems, aimed at failure points before they reach users at scale.</p>
+        </article>
+        <article class="card card--blue">
+          <span class="card__kicker">Platform</span>
+          <h3>Tools, cloud, and services</h3>
+          <p>Internal tooling in Python and Flask. Cloud automation on AWS, Kubernetes, and Docker. Backend services built as microservices.</p>
+        </article>
+        <article class="card card--purple">
+          <span class="card__kicker">T-Mobile</span>
+          <h3>Automations for cell towers</h3>
+          <p>Supported the automation that runs cell-tower workflows, built so millions of customers stay connected when those systems are under load.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section__head">
+        <span class="section__index">05</span>
+        <h2 class="section__title">Skills</h2>
+      </div>
+      <ul class="tags">
+        <li>Chaos engineering</li>
+        <li>Fault injection</li>
+        <li>AI/ML reliability</li>
+        <li>Resilience engineering</li>
+        <li>Python</li>
+        <li>Flask</li>
+        <li>AWS</li>
+        <li>Kubernetes</li>
+        <li>Docker</li>
+        <li>Microservices</li>
+        <li>Backend development</li>
+        <li>Internal tooling</li>
+      </ul>
+    </section>
+
+    <section class="section" id="speaking">
+      <div class="section__head">
+        <span class="section__index">06</span>
+        <h2 class="section__title">Speaking</h2>
+      </div>
+      <div class="callout">
+        <p>
+          I talk about engineering, chaos, AI, and education. Have a podcast or an event coming up? Let's chat.
+        </p>
+        <a class="btn" href="#contact">Invite me to speak</a>
+      </div>
+    </section>
+
+    <section class="section" id="blog">
+      <div class="section__head">
+        <span class="section__index">07</span>
+        <h2 class="section__title">Blog</h2>
+      </div>
+      <div class="callout">
+        <p>Under construction.</p>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="section__head">
+        <span class="section__index">08</span>
+        <h2 class="section__title">Contact</h2>
+      </div>
+      <div class="contact">
+        <p>
+          Philadelphia, PA. Always open to connecting — whether you're building
+          in AI, MLOps, chaos engineering, or cloud infrastructure.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--big" href="https://www.linkedin.com/in/joncanales/" target="_blank" rel="noopener noreferrer">
+            LinkedIn <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Jonathan Canales</span>
+    <span>Software &amp; Chaos Engineer</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
