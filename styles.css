@@ -327,10 +327,44 @@ body::after {
   box-shadow: var(--shadow);
 }
 
+.career-group + .career-group { margin-top: 40px; }
+
+.career-group__title {
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
 .job__company { font-weight: 600; }
 .job__when { color: var(--faint); font-size: 0.9rem; }
 .job__role { font-size: 1.45rem; margin-bottom: 8px; }
 .job__summary { color: var(--muted); max-width: 62ch; }
+
+.job__points {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.job__points li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.job__points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
 
 .cards {
   display: grid;

@@ -24,7 +24,7 @@
     </a>
     <nav class="nav__links" id="navLinks" aria-label="Primary">
       <a href="#about">About</a>
-      <a href="#experience">Experience</a>
+      <a href="#career">Career</a>
       <a href="#education">Education</a>
       <a href="#projects">Focus</a>
       <a href="#skills">Skills</a>
@@ -125,40 +125,76 @@
       </div>
     </section>
 
-    <section class="section" id="experience">
+    <section class="section" id="career">
       <div class="section__head">
         <span class="section__index">02</span>
-        <h2 class="section__title">Experience</h2>
+        <h2 class="section__title">Career</h2>
       </div>
-      <div class="jobs">
-        <article class="job">
-          <div class="job__meta">
-            <p class="job__company">NBCUniversal</p>
-            <p class="job__when">Current</p>
-          </div>
-          <div>
-            <h3 class="job__role">Software &amp; Chaos Engineer</h3>
-            <p class="job__summary">
-              Resilience and reliability for OTT streaming platforms serving
-              40+ million users — Peacock, Sky, Showmax, and NOW/WOW. Chaos
-              engineering and fault injection, AI/ML reliability testing, and
-              the automation behind both.
-            </p>
-          </div>
-        </article>
-        <article class="job">
-          <div class="job__meta">
-            <p class="job__company">T-Mobile</p>
-          </div>
-          <div>
-            <h3 class="job__role">Software Engineer → Internal Tooling + Automation</h3>
-            <p class="job__summary">
-              Supported the automations behind T-Mobile cell towers, keeping
-              those workflows reliable for millions of customers on the network.
-            </p>
-          </div>
-        </article>
+
+      <div class="career-group">
+        <h3 class="career-group__title">Software Engineering</h3>
+        <div class="jobs">
+          <article class="job">
+            <div class="job__meta">
+              <p class="job__company">NBCUniversal</p>
+              <p class="job__when">Current</p>
+            </div>
+            <div>
+              <h3 class="job__role">Software &amp; Chaos Engineer</h3>
+              <ul class="job__points">
+                <li>Resilience and reliability for Peacock, Sky, Showmax, and NOW/WOW, serving 40+ million users.</li>
+                <li>Chaos engineering and fault injection on production streaming paths.</li>
+                <li>Reliability testing for AI and ML systems before failures reach users.</li>
+                <li>Automation that makes those checks repeatable at scale.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job__meta">
+              <p class="job__company">T-Mobile</p>
+            </div>
+            <div>
+              <h3 class="job__role">Software Engineer → Internal Tooling + Automation</h3>
+              <ul class="job__points">
+                <li>Supported the automations behind cell-tower workflows.</li>
+                <li>Kept those systems reliable for millions of customers on the network.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </div>
+
+      <div class="career-group" id="teaching">
+        <h3 class="career-group__title">Teaching / Education</h3>
+        <div class="jobs">
+          <article class="job">
+            <div class="job__meta">
+              <p class="job__company">South Jersey Innovation Center</p>
+            </div>
+            <div>
+              <h3 class="job__role">Developer / Coding Instructor</h3>
+              <ul class="job__points">
+                <li>Automated audience segmentation by integrating Jumbula with Constant Contact via Zapier, routing registrants into distinct distribution lists such as scholastic and adult events, and eliminating manual CSV exports.</li>
+                <li>Streamlined weekly and event-driven email marketing by pairing automated list syncing with Constant Contact’s native AI Assistant, accelerating newsletter drafts while a person reviews every send.</li>
+                <li>Designed and taught hands-on courses in artificial intelligence, machine learning, Python, game development, and coding fundamentals.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="job__meta">
+              <p class="job__company">Western Governors University</p>
+            </div>
+            <div>
+              <h3 class="job__role">Vice President, Computer Science Club</h3>
+              <ul class="job__points">
+                <li>Coordinated events for 1,000+ members and built career-readiness programming: resume and mock-interview workshops, data structures and algorithms nights, and group projects.</li>
+                <li>Mentored students on data structures and algorithms, coding, and career decisions.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+
     </section>
 
     <section class="section" id="education">
@@ -174,6 +210,10 @@
           </div>
           <div>
             <h3 class="job__role">M.S. Computer Science — AI/ML</h3>
+            <ul class="job__points">
+              <li>Graduate degree in computer science, focused on artificial intelligence and machine learning.</li>
+              <li>In progress alongside production work on AI reliability.</li>
+            </ul>
           </div>
         </article>
         <article class="job">
@@ -183,6 +223,10 @@
           </div>
           <div>
             <h3 class="job__role">Computer Science, Minor in Data Science</h3>
+            <ul class="job__points">
+              <li>Bachelor of Arts in Computer Science.</li>
+              <li>Minor in Data Science.</li>
+            </ul>
           </div>
         </article>
         <article class="job">
@@ -192,6 +236,9 @@
           </div>
           <div>
             <h3 class="job__role">AWS Certified Developer – Associate</h3>
+            <ul class="job__points">
+              <li>Associate certification for developing applications on AWS.</li>
+            </ul>
           </div>
         </article>
       </div>
